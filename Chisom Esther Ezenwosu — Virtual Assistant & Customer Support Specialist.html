@@ -1,0 +1,1108 @@
+<!DOCTYPE html>
+<!-- saved from url=(0069)file:///C:/Users/LENOVO/Downloads/remixed-51b8e1a9%20(1).html#contact -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Chisom Esther Ezenwosu — Virtual Assistant &amp; Customer Support Specialist</title>
+<link href="./Chisom Esther Ezenwosu — Virtual Assistant &amp; Customer Support Specialist_files/css2" rel="stylesheet">
+<style>
+  :root {
+    --forest: #1a2e1f;
+    --deep-green: #243929;
+    --mid-green: #2f4d38;
+    --gold: #c9a84c;
+    --gold-light: #e2c47a;
+    --gold-pale: #f5e6b8;
+    --cream: #faf7f0;
+    --warm-white: #f7f3ea;
+    --text-dark: #1a1a1a;
+    --text-mid: #3a3a3a;
+    --text-light: #6b6b6b;
+    --border: rgba(201,168,76,0.25);
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    font-family: 'Jost', sans-serif;
+    background: var(--cream);
+    color: var(--text-dark);
+    overflow-x: hidden;
+  }
+
+  /* ── NAV ── */
+  nav {
+    position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+    display: flex; justify-content: space-between; align-items: center;
+    padding: 1.2rem 5%;
+    background: rgba(26,46,31,0.97);
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid rgba(201,168,76,0.2);
+  }
+  .nav-logo {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.3rem; font-weight: 400; letter-spacing: 0.05em;
+    color: var(--gold-light);
+  }
+  .nav-links { display: flex; gap: 2.5rem; list-style: none; }
+  .nav-links a {
+    color: rgba(255,255,255,0.75);
+    text-decoration: none; font-size: 0.78rem;
+    letter-spacing: 0.12em; text-transform: uppercase; font-weight: 500;
+    transition: color 0.25s;
+  }
+  .nav-links a:hover { color: var(--gold-light); }
+
+  /* ── HERO ── */
+  .hero {
+    min-height: 100vh;
+    background: var(--forest);
+    display: flex; align-items: center;
+    padding: 0 5%;
+    position: relative;
+    overflow: hidden;
+  }
+  .hero::before {
+    content: '';
+    position: absolute; inset: 0;
+    background:
+      radial-gradient(ellipse 70% 60% at 80% 50%, rgba(201,168,76,0.07) 0%, transparent 70%),
+      radial-gradient(ellipse 40% 80% at 5% 80%, rgba(47,77,56,0.6) 0%, transparent 60%);
+  }
+  .hero-grid {
+    display: grid; grid-template-columns: 1fr 1fr;
+    gap: 5rem; align-items: center;
+    max-width: 1200px; margin: 0 auto; width: 100%;
+    padding-top: 80px; position: relative; z-index: 1;
+  }
+  .hero-text { animation: fadeUp 0.9s ease both; }
+  .hero-eyebrow {
+    font-size: 0.72rem; letter-spacing: 0.22em; text-transform: uppercase;
+    color: var(--gold); font-weight: 500; margin-bottom: 1.4rem;
+    display: flex; align-items: center; gap: 0.8rem;
+  }
+  .hero-eyebrow::before {
+    content: ''; display: block; width: 36px; height: 1px; background: var(--gold);
+  }
+  .hero-name {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(3rem, 5.5vw, 5.2rem);
+    font-weight: 300; line-height: 1.08;
+    color: #fff; margin-bottom: 0.3rem;
+    letter-spacing: -0.01em;
+  }
+  .hero-name span { font-style: italic; color: var(--gold-light); }
+  .hero-title {
+    font-size: 0.82rem; letter-spacing: 0.16em; text-transform: uppercase;
+    color: rgba(255,255,255,0.5); margin-bottom: 2rem; font-weight: 400;
+  }
+  .hero-tagline {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.25rem; font-weight: 300; line-height: 1.7;
+    color: rgba(255,255,255,0.65); margin-bottom: 2.5rem; font-style: italic;
+    max-width: 460px;
+  }
+  .hero-cta-row { display: flex; gap: 1rem; align-items: center; flex-wrap: wrap; }
+  .btn-primary {
+    background: var(--gold);
+    color: var(--forest);
+    padding: 0.85rem 2rem;
+    font-family: 'Jost', sans-serif;
+    font-size: 0.78rem; font-weight: 600;
+    letter-spacing: 0.12em; text-transform: uppercase;
+    border: none; cursor: pointer; text-decoration: none;
+    display: inline-block; transition: background 0.25s, transform 0.2s;
+  }
+  .btn-primary:hover { background: var(--gold-light); transform: translateY(-1px); }
+  .btn-secondary {
+    color: rgba(255,255,255,0.7);
+    font-size: 0.78rem; letter-spacing: 0.12em; text-transform: uppercase;
+    text-decoration: none; font-weight: 500;
+    display: flex; align-items: center; gap: 0.5rem;
+    border-bottom: 1px solid rgba(255,255,255,0.25);
+    padding-bottom: 2px; transition: color 0.25s, border-color 0.25s;
+  }
+  .btn-secondary:hover { color: var(--gold-light); border-color: var(--gold); }
+
+  .hero-image-wrap {
+    display: flex; justify-content: center; align-items: flex-end;
+    animation: fadeUp 0.9s 0.2s ease both;
+    position: relative;
+  }
+  .hero-img-frame {
+    position: relative; width: 100%; max-width: 420px;
+  }
+  .hero-img-frame::before {
+    content: '';
+    position: absolute; top: -16px; right: -16px;
+    width: 100%; height: 100%;
+    border: 1px solid rgba(201,168,76,0.35);
+    z-index: 0;
+  }
+  .hero-img-frame img {
+    width: 100%; display: block;
+    position: relative; z-index: 1;
+    filter: grayscale(8%) contrast(1.04);
+    object-fit: cover;
+  }
+  .hero-badge {
+    position: absolute; bottom: 2rem; left: -2rem; z-index: 2;
+    background: var(--gold);
+    padding: 1rem 1.4rem;
+  }
+  .hero-badge-num {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 2rem; font-weight: 600; color: var(--forest); line-height: 1;
+  }
+  .hero-badge-label {
+    font-size: 0.65rem; letter-spacing: 0.14em; text-transform: uppercase;
+    color: var(--forest); font-weight: 600; margin-top: 0.15rem;
+  }
+
+  /* ── SECTION BASE ── */
+  section { padding: 100px 5%; }
+  .section-inner { max-width: 1200px; margin: 0 auto; }
+  .section-label {
+    font-size: 0.68rem; letter-spacing: 0.22em; text-transform: uppercase;
+    color: var(--gold); font-weight: 600; margin-bottom: 1rem;
+    display: flex; align-items: center; gap: 0.8rem;
+  }
+  .section-label::after {
+    content: ''; display: block; width: 40px; height: 1px; background: var(--gold);
+  }
+  .section-title {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(2rem, 4vw, 3.4rem);
+    font-weight: 300; line-height: 1.2; color: var(--forest);
+    margin-bottom: 1.2rem; letter-spacing: -0.01em;
+  }
+  .section-title em { font-style: italic; color: var(--mid-green); }
+
+  /* ── STATS BAR ── */
+  .stats-bar {
+    background: var(--deep-green);
+    padding: 40px 5%;
+  }
+  .stats-inner {
+    max-width: 1200px; margin: 0 auto;
+    display: grid; grid-template-columns: repeat(4, 1fr);
+    gap: 1px; background: rgba(201,168,76,0.15);
+  }
+  .stat-item {
+    background: var(--deep-green);
+    padding: 2rem 2.5rem; text-align: center;
+  }
+  .stat-num {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 2.8rem; font-weight: 300; color: var(--gold-light);
+    line-height: 1;
+  }
+  .stat-label {
+    font-size: 0.72rem; letter-spacing: 0.14em; text-transform: uppercase;
+    color: rgba(255,255,255,0.5); margin-top: 0.5rem; font-weight: 400;
+  }
+
+  /* ── ABOUT ── */
+  #about { background: var(--warm-white); }
+  .about-grid {
+    display: grid; grid-template-columns: 1fr 1.2fr;
+    gap: 6rem; align-items: start;
+  }
+  .about-img-col { position: relative; }
+  .about-img-outer { position: relative; }
+  .about-img-outer::after {
+    content: '';
+    position: absolute; bottom: -20px; left: -20px;
+    width: 60%; height: 60%;
+    background: var(--gold); opacity: 0.12; z-index: 0;
+  }
+  .about-img-outer img {
+    width: 100%; display: block;
+    position: relative; z-index: 1;
+    box-shadow: 0 30px 80px rgba(26,46,31,0.18);
+    object-fit: cover;
+  }
+  .about-quote {
+    margin-top: 2.5rem;
+    border-left: 2px solid var(--gold);
+    padding-left: 1.5rem;
+  }
+  .about-quote p {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.25rem; font-style: italic; font-weight: 300;
+    color: var(--mid-green); line-height: 1.65;
+  }
+  .about-text p {
+    font-size: 0.97rem; line-height: 1.85; color: var(--text-mid);
+    margin-bottom: 1.4rem; font-weight: 300;
+  }
+  .about-text strong { color: var(--forest); font-weight: 600; }
+  .info-grid {
+    display: grid; grid-template-columns: 1fr 1fr;
+    gap: 0.6rem 2rem; margin: 2rem 0;
+  }
+  .info-item {
+    display: flex; flex-direction: column; gap: 0.15rem;
+    padding: 0.8rem 0; border-bottom: 1px solid rgba(201,168,76,0.2);
+  }
+  .info-key {
+    font-size: 0.65rem; letter-spacing: 0.18em; text-transform: uppercase;
+    color: var(--gold); font-weight: 600;
+  }
+  .info-val { font-size: 0.9rem; color: var(--text-mid); font-weight: 400; }
+
+  /* Tools in About */
+  .about-tools {
+    margin: 2rem 0 1.5rem;
+  }
+  .about-tools-label {
+    font-size: 0.68rem; letter-spacing: 0.2em; text-transform: uppercase;
+    color: var(--gold); font-weight: 600; margin-bottom: 1rem;
+    padding-bottom: 0.5rem; border-bottom: 1px solid rgba(201,168,76,0.2);
+  }
+  .about-tool-chips { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+  .about-tool-chip {
+    background: #fff;
+    border: 1px solid rgba(201,168,76,0.3);
+    padding: 0.35rem 0.9rem;
+    font-size: 0.78rem; color: var(--text-mid); font-weight: 400;
+    letter-spacing: 0.03em;
+    transition: all 0.2s;
+  }
+  .about-tool-chip:hover {
+    background: var(--forest); color: var(--gold-light);
+    border-color: var(--forest);
+  }
+
+  /* ── SERVICES ── */
+  #services { background: var(--cream); }
+  .services-intro {
+    display: grid; grid-template-columns: 1.2fr 1fr;
+    gap: 4rem; align-items: end; margin-bottom: 5rem;
+  }
+  .services-intro p {
+    font-size: 0.97rem; line-height: 1.85; color: var(--text-mid);
+    font-weight: 300; margin-top: 1rem;
+  }
+  .services-grid {
+    display: grid; grid-template-columns: repeat(3, 1fr);
+    gap: 1.5px; background: rgba(201,168,76,0.15);
+  }
+  .service-card {
+    background: var(--cream);
+    padding: 2.5rem; position: relative; overflow: hidden;
+    transition: background 0.3s;
+  }
+  .service-card:hover { background: var(--forest); }
+  .service-card:hover .service-title,
+  .service-card:hover .service-desc,
+  .service-card:hover .service-list li { color: rgba(255,255,255,0.85); }
+  .service-card:hover .service-icon { color: var(--gold); }
+  .service-card:hover .service-num { color: rgba(201,168,76,0.2); }
+  .service-num {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 4rem; font-weight: 300; color: rgba(26,46,31,0.06);
+    position: absolute; top: 1.2rem; right: 1.5rem;
+    line-height: 1; transition: color 0.3s;
+  }
+  .service-icon {
+    font-size: 1.6rem; margin-bottom: 1.4rem;
+    color: var(--gold); transition: color 0.3s;
+  }
+  .service-title {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.5rem; font-weight: 400; color: var(--forest);
+    margin-bottom: 0.8rem; transition: color 0.3s;
+  }
+  .service-desc {
+    font-size: 0.85rem; color: var(--text-light); line-height: 1.7;
+    margin-bottom: 1.2rem; font-weight: 300; transition: color 0.3s;
+  }
+  .service-list { list-style: none; }
+  .service-list li {
+    font-size: 0.82rem; color: var(--text-mid); padding: 0.35rem 0;
+    border-bottom: 1px solid rgba(201,168,76,0.15);
+    display: flex; align-items: center; gap: 0.6rem;
+    font-weight: 300; transition: color 0.3s;
+  }
+  .service-list li::before {
+    content: '—'; color: var(--gold); font-size: 0.7rem; flex-shrink: 0;
+  }
+  .service-list li:last-child { border-bottom: none; }
+
+  /* ── EXPERIENCE ── */
+  #experience { background: var(--forest); }
+  #experience .section-title { color: #fff; }
+  #experience .section-label { color: var(--gold-light); }
+  #experience .section-label::after { background: var(--gold-light); }
+  .exp-intro {
+    max-width: 560px; font-size: 0.97rem; line-height: 1.85;
+    color: rgba(255,255,255,0.55); font-weight: 300; margin-bottom: 4rem;
+  }
+  .exp-timeline { position: relative; }
+  .exp-timeline::before {
+    content: '';
+    position: absolute; left: 0; top: 0; bottom: 0;
+    width: 1px; background: rgba(201,168,76,0.25);
+  }
+  .exp-item {
+    padding: 0 0 3rem 3.5rem; position: relative;
+  }
+  .exp-item::before {
+    content: '';
+    position: absolute; left: -5px; top: 8px;
+    width: 11px; height: 11px;
+    border-radius: 50%; background: var(--gold);
+    box-shadow: 0 0 0 4px rgba(201,168,76,0.15);
+  }
+  .exp-period {
+    font-size: 0.7rem; letter-spacing: 0.16em; text-transform: uppercase;
+    color: var(--gold); font-weight: 600; margin-bottom: 0.6rem;
+  }
+  .exp-role {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.6rem; font-weight: 400; color: #fff; margin-bottom: 0.3rem;
+  }
+  .exp-company {
+    font-size: 0.82rem; letter-spacing: 0.1em; text-transform: uppercase;
+    color: rgba(255,255,255,0.4); margin-bottom: 1.4rem; font-weight: 400;
+  }
+  .exp-achievements {
+    list-style: none; display: flex; flex-direction: column; gap: 0.6rem;
+  }
+  .exp-achievements li {
+    font-size: 0.88rem; color: rgba(255,255,255,0.65); line-height: 1.6;
+    padding-left: 1.2rem; position: relative; font-weight: 300;
+  }
+  .exp-achievements li::before {
+    content: '▸'; color: var(--gold); font-size: 0.65rem;
+    position: absolute; left: 0; top: 0.15rem;
+  }
+  .exp-highlight { color: var(--gold-pale); font-weight: 500; }
+
+  /* ── TOOLS ── */
+  #tools { background: var(--warm-white); }
+  .tools-intro-row {
+    display: grid; grid-template-columns: 1.2fr 1fr;
+    gap: 4rem; align-items: end; margin-bottom: 3.5rem;
+  }
+  .tools-intro-row p {
+    font-size: 0.95rem; line-height: 1.85; color: var(--text-mid);
+    font-weight: 300; margin-top: 0.8rem;
+  }
+  .tools-categories { display: flex; flex-direction: column; gap: 2.5rem; }
+  .tool-category-label {
+    font-size: 0.68rem; letter-spacing: 0.2em; text-transform: uppercase;
+    color: var(--gold); font-weight: 600; margin-bottom: 1rem;
+    padding-bottom: 0.5rem; border-bottom: 1px solid rgba(201,168,76,0.2);
+  }
+  .tool-chips { display: flex; flex-wrap: wrap; gap: 0.6rem; }
+  .tool-chip {
+    background: #fff;
+    border: 1px solid rgba(201,168,76,0.25);
+    padding: 0.5rem 1.1rem;
+    font-size: 0.8rem; color: var(--text-mid); font-weight: 400;
+    letter-spacing: 0.04em;
+    transition: all 0.2s;
+  }
+  .tool-chip:hover {
+    background: var(--forest); color: var(--gold-light);
+    border-color: var(--forest);
+  }
+
+  /* ── ACHIEVEMENTS ── */
+  #achievements { background: var(--cream); }
+  .achievements-grid {
+    display: grid; grid-template-columns: repeat(2, 1fr);
+    gap: 1.5px; background: rgba(201,168,76,0.15);
+    margin-top: 3rem;
+  }
+  .achievement-card {
+    background: var(--cream); padding: 2.5rem;
+    display: flex; gap: 1.5rem; align-items: flex-start;
+    transition: background 0.25s;
+  }
+  .achievement-card:hover { background: var(--forest); }
+  .achievement-card:hover .ach-title,
+  .achievement-card:hover .ach-desc { color: rgba(255,255,255,0.8); }
+  .ach-icon {
+    width: 44px; height: 44px; flex-shrink: 0;
+    background: rgba(201,168,76,0.12);
+    display: flex; align-items: center; justify-content: center;
+    font-size: 1.2rem;
+    border: 1px solid rgba(201,168,76,0.25);
+  }
+  .ach-title {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.2rem; font-weight: 400; color: var(--forest);
+    margin-bottom: 0.5rem; transition: color 0.25s;
+  }
+  .ach-desc {
+    font-size: 0.85rem; color: var(--text-light);
+    line-height: 1.65; font-weight: 300; transition: color 0.25s;
+  }
+
+  /* ── EDUCATION ── */
+  #education { background: var(--deep-green); }
+  #education .section-title { color: #fff; }
+  #education .section-label { color: var(--gold-light); }
+  #education .section-label::after { background: var(--gold-light); }
+  .edu-card {
+    display: grid; grid-template-columns: auto 1fr;
+    gap: 3rem; align-items: start;
+    max-width: 700px;
+  }
+  .edu-year {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 3.5rem; font-weight: 300; color: rgba(201,168,76,0.3);
+    line-height: 1;
+  }
+  .edu-degree {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.8rem; font-weight: 400; color: #fff; margin-bottom: 0.4rem;
+  }
+  .edu-school {
+    font-size: 0.8rem; letter-spacing: 0.14em; text-transform: uppercase;
+    color: rgba(255,255,255,0.45); font-weight: 400; margin-bottom: 1rem;
+  }
+  .edu-desc {
+    font-size: 0.9rem; color: rgba(255,255,255,0.55); line-height: 1.7; font-weight: 300;
+  }
+
+  /* ── STRENGTHS ── */
+  #strengths { background: var(--cream); }
+  .strengths-grid {
+    display: grid; grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem; margin-top: 3rem;
+  }
+  .strength-item {
+    padding: 2rem;
+    border: 1px solid rgba(201,168,76,0.2);
+    background: #fff;
+    transition: border-color 0.25s, transform 0.25s;
+  }
+  .strength-item:hover {
+    border-color: var(--gold);
+    transform: translateY(-3px);
+    box-shadow: 0 12px 40px rgba(26,46,31,0.08);
+  }
+  .strength-icon { font-size: 1.5rem; margin-bottom: 1rem; }
+  .strength-name {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.2rem; color: var(--forest); margin-bottom: 0.5rem; font-weight: 400;
+  }
+  .strength-desc {
+    font-size: 0.82rem; color: var(--text-light); line-height: 1.6; font-weight: 300;
+  }
+
+  /* ── CONTACT ── */
+  #contact { background: var(--forest); }
+  #contact .section-title { color: #fff; }
+  #contact .section-label { color: var(--gold-light); }
+  #contact .section-label::after { background: var(--gold-light); }
+  .contact-layout {
+    display: grid; grid-template-columns: 1fr 1fr;
+    gap: 5rem; align-items: start; margin-top: 3rem;
+  }
+  .contact-intro {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.4rem; font-weight: 300; font-style: italic;
+    color: rgba(255,255,255,0.65); line-height: 1.7; margin-bottom: 2.5rem;
+  }
+  .contact-items { display: flex; flex-direction: column; gap: 1.5rem; }
+  .contact-item { display: flex; gap: 1.2rem; align-items: flex-start; }
+  .contact-item-icon {
+    width: 40px; height: 40px; flex-shrink: 0;
+    background: rgba(201,168,76,0.1);
+    border: 1px solid rgba(201,168,76,0.25);
+    display: flex; align-items: center; justify-content: center;
+    font-size: 1rem; color: var(--gold);
+  }
+  .contact-item-label {
+    font-size: 0.65rem; letter-spacing: 0.18em; text-transform: uppercase;
+    color: rgba(255,255,255,0.35); margin-bottom: 0.25rem; font-weight: 600;
+  }
+  .contact-item-value {
+    font-size: 0.92rem; color: rgba(255,255,255,0.8); font-weight: 300;
+  }
+  .contact-cta-box {
+    background: rgba(201,168,76,0.07);
+    border: 1px solid rgba(201,168,76,0.2);
+    padding: 3rem;
+  }
+  .contact-cta-title {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.8rem; color: #fff; font-weight: 300;
+    margin-bottom: 1rem;
+  }
+  .contact-cta-body {
+    font-size: 0.88rem; color: rgba(255,255,255,0.5);
+    line-height: 1.75; font-weight: 300; margin-bottom: 2rem;
+  }
+  .avail-badge {
+    display: inline-flex; align-items: center; gap: 0.5rem;
+    background: rgba(201,168,76,0.12);
+    border: 1px solid rgba(201,168,76,0.3);
+    padding: 0.5rem 1rem;
+    font-size: 0.72rem; letter-spacing: 0.12em; text-transform: uppercase;
+    color: var(--gold-light); margin-bottom: 2rem;
+  }
+  .avail-dot {
+    width: 7px; height: 7px; border-radius: 50%;
+    background: #4ade80;
+    box-shadow: 0 0 6px #4ade80;
+    animation: pulse 1.8s ease-in-out infinite;
+  }
+
+  /* ── FOOTER ── */
+  footer {
+    background: var(--forest);
+    border-top: 1px solid rgba(201,168,76,0.15);
+    padding: 2.5rem 5%;
+    display: flex; justify-content: space-between; align-items: center;
+    flex-wrap: wrap; gap: 1rem;
+  }
+  .footer-copy {
+    font-size: 0.75rem; color: rgba(255,255,255,0.3);
+    letter-spacing: 0.08em;
+  }
+  .footer-brand {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1rem; color: var(--gold); letter-spacing: 0.06em;
+  }
+
+  /* ── ANIMATIONS ── */
+  @keyframes fadeUp {
+    from { opacity: 0; transform: translateY(28px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+  @keyframes pulse {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0.4; }
+  }
+
+  .reveal {
+    opacity: 0; transform: translateY(24px);
+    transition: opacity 0.7s ease, transform 0.7s ease;
+  }
+  .reveal.visible { opacity: 1; transform: translateY(0); }
+  .reveal-delay-1 { transition-delay: 0.1s; }
+  .reveal-delay-2 { transition-delay: 0.2s; }
+  .reveal-delay-3 { transition-delay: 0.3s; }
+
+  /* ── RESPONSIVE ── */
+  @media (max-width: 900px) {
+    .hero-grid { grid-template-columns: 1fr; gap: 3rem; }
+    .hero-image-wrap { order: -1; }
+    .hero-img-frame { max-width: 300px; margin: 0 auto; }
+    .hero-badge { left: 0; bottom: -1rem; }
+    .about-grid { grid-template-columns: 1fr; gap: 3rem; }
+    .services-grid { grid-template-columns: 1fr; }
+    .services-intro { grid-template-columns: 1fr; gap: 1.5rem; }
+    .stats-inner { grid-template-columns: repeat(2, 1fr); }
+    .achievements-grid { grid-template-columns: 1fr; }
+    .contact-layout { grid-template-columns: 1fr; }
+    .tools-intro-row { grid-template-columns: 1fr; }
+    .strengths-grid { grid-template-columns: 1fr 1fr; }
+    nav .nav-links { display: none; }
+  }
+  @media (max-width: 560px) {
+    .stats-inner { grid-template-columns: 1fr 1fr; }
+    .strengths-grid { grid-template-columns: 1fr; }
+    .info-grid { grid-template-columns: 1fr; }
+  }
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <div class="nav-logo">Chisom Esther Ezenwosu</div>
+  <ul class="nav-links">
+    <li><a href="file:///C:/Users/LENOVO/Downloads/remixed-51b8e1a9%20(1).html#about">About</a></li>
+    <li><a href="file:///C:/Users/LENOVO/Downloads/remixed-51b8e1a9%20(1).html#services">Services</a></li>
+    <li><a href="file:///C:/Users/LENOVO/Downloads/remixed-51b8e1a9%20(1).html#experience">Experience</a></li>
+    <li><a href="file:///C:/Users/LENOVO/Downloads/remixed-51b8e1a9%20(1).html#tools">Tools</a></li>
+    <li><a href="file:///C:/Users/LENOVO/Downloads/remixed-51b8e1a9%20(1).html#contact">Contact</a></li>
+  </ul>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-grid">
+    <div class="hero-text">
+      <p class="hero-eyebrow">Virtual Assistant &amp; Remote Operations</p>
+      <h1 class="hero-name">Chisom <span>Esther</span><br>Ezenwosu</h1>
+      <p class="hero-title">Virtual Assistant · Customer Support · Administrative Operations</p>
+      <p class="hero-tagline">"I keep things running so you can focus on what actually moves your business forward."</p>
+      <div class="hero-cta-row">
+        <a href="file:///C:/Users/LENOVO/Downloads/remixed-51b8e1a9%20(1).html#contact" class="btn-primary">Work With Me</a>
+        <a href="file:///C:/Users/LENOVO/Downloads/remixed-51b8e1a9%20(1).html#services" class="btn-secondary">View Services →</a>
+      </div>
+    </div>
+    <div class="hero-image-wrap">
+      <div class="hero-img-frame">
+        <img src="file:///C:/Users/LENOVO/Downloads/chisom-photo.png" alt="Chisom Esther Ezenwosu">
+        <div class="hero-badge">
+          <div class="hero-badge-num">1+</div>
+          <div class="hero-badge-label">Year of<br>Excellence</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- STATS BAR -->
+<div class="stats-bar">
+  <div class="stats-inner">
+    <div class="stat-item reveal visible">
+      <div class="stat-num">50+</div>
+      <div class="stat-label">Weekly Inquiries Managed</div>
+    </div>
+    <div class="stat-item reveal reveal-delay-1 visible">
+      <div class="stat-num">40%</div>
+      <div class="stat-label">Response Time Reduction</div>
+    </div>
+    <div class="stat-item reveal reveal-delay-2 visible">
+      <div class="stat-num">95%</div>
+      <div class="stat-label">Customer Satisfaction Rate</div>
+    </div>
+    <div class="stat-item reveal reveal-delay-3 visible">
+      <div class="stat-num">100%</div>
+      <div class="stat-label">Remote-Ready &amp; Available</div>
+    </div>
+  </div>
+</div>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="section-inner">
+    <div class="about-grid">
+
+      <!-- LEFT: Photo -->
+      <div class="about-img-col reveal visible">
+        <div class="about-img-outer">
+          <img src="file:///C:/Users/LENOVO/Downloads/chisom-photo.png" alt="Chisom Esther Ezenwosu">
+        </div>
+        <div class="about-quote" style="margin-top:2.5rem">
+          <p>"Good work isn't just about getting things done — it's about caring how they get done."</p>
+        </div>
+      </div>
+
+      <!-- RIGHT: Text + Tools -->
+      <div class="about-text reveal reveal-delay-1 visible">
+        <p class="section-label">About Me</p>
+        <h2 class="section-title">Reliable.<br><em>Ready to Deliver.</em></h2>
+
+        <p>Hi, I'm Chisom — a Virtual Assistant and Customer Support Specialist with <strong>over a year of remote experience</strong> helping businesses stay organised, responsive, and efficient. I've worked with clients across admin coordination, inbox management, customer communication, and digital operations.</p>
+
+        <p>I'm comfortable with tools like <strong>Google Workspace, HubSpot, Notion, Asana, Trello, Canva</strong>, and more. I pick up new platforms quickly and always try to understand the bigger picture of how a business works — not just the tasks I've been handed.</p>
+
+        <p>I'm based in <strong>Awka, Nigeria</strong> and available to work remotely with clients across time zones. I value clear communication, keeping things simple, and getting results without needing to be chased.</p>
+
+        <div class="info-grid">
+          <div class="info-item">
+            <span class="info-key">Location</span>
+            <span class="info-val">Awka, Nigeria (Remote)</span>
+          </div>
+          <div class="info-item">
+            <span class="info-key">Availability</span>
+            <span class="info-val">Open to Opportunities</span>
+          </div>
+          <div class="info-item">
+            <span class="info-key">Experience</span>
+            <span class="info-val">1 Year · Remote Operations</span>
+          </div>
+          <div class="info-item">
+            <span class="info-key">Specialisation</span>
+            <span class="info-val">VA · Customer Support · Admin</span>
+          </div>
+          <div class="info-item">
+            <span class="info-key">Email</span>
+            <span class="info-val">ezenwosuesther@gmail.com</span>
+          </div>
+          <div class="info-item">
+            <span class="info-key">Phone</span>
+            <span class="info-val">+234 814 477 9176</span>
+          </div>
+        </div>
+
+        <!-- Tools in About -->
+        <div class="about-tools">
+          <p class="about-tools-label">Tools I Work With</p>
+          <div class="about-tool-chips">
+            <span class="about-tool-chip">Notion</span>
+            <span class="about-tool-chip">Asana</span>
+            <span class="about-tool-chip">Trello</span>
+            <span class="about-tool-chip">ClickUp</span>
+            <span class="about-tool-chip">Gmail</span>
+            <span class="about-tool-chip">Google Calendar</span>
+            <span class="about-tool-chip">Google Drive</span>
+            <span class="about-tool-chip">Google Docs</span>
+            <span class="about-tool-chip">Google Sheets</span>
+            <span class="about-tool-chip">Google Slides</span>
+            <span class="about-tool-chip">Google Forms</span>
+            <span class="about-tool-chip">HubSpot CRM</span>
+            <span class="about-tool-chip">Zapier</span>
+            <span class="about-tool-chip">n8n</span>
+            <span class="about-tool-chip">Make.com</span>
+            <span class="about-tool-chip">Canva</span>
+            <span class="about-tool-chip">Claude AI</span>
+            <span class="about-tool-chip">ChatGPT</span>
+            <span class="about-tool-chip">Zoho</span>
+          </div>
+        </div>
+
+        <a href="file:///C:/Users/LENOVO/Downloads/remixed-51b8e1a9%20(1).html#contact" class="btn-primary">Get In Touch</a>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section id="services">
+  <div class="section-inner">
+    <div class="services-intro">
+      <div class="reveal visible">
+        <p class="section-label">Core Services</p>
+        <h2 class="section-title">What I Can Do<br>for Your <em>Business</em></h2>
+      </div>
+      <div class="reveal reveal-delay-1 visible">
+        <p>Every service I offer is built around one goal: giving you back your time. I handle the day-to-day so you can focus on growing what matters most to you.</p>
+      </div>
+    </div>
+
+    <div class="services-grid">
+      <div class="service-card reveal visible">
+        <span class="service-num">01</span>
+        <div class="service-icon">🗂️</div>
+        <h3 class="service-title">Administrative Support</h3>
+        <p class="service-desc">Organised, reliable back-office support that keeps your business on track — even when you're offline.</p>
+        <ul class="service-list">
+          <li>Email inbox management &amp; organisation (50+ weekly)</li>
+          <li>Calendar scheduling &amp; appointment coordination</li>
+          <li>Cross-timezone meeting scheduling &amp; follow-ups</li>
+          <li>Data entry, documentation &amp; reporting</li>
+          <li>Google Drive &amp; cloud file organisation</li>
+          <li>Workflow setup &amp; process documentation</li>
+        </ul>
+      </div>
+
+      <div class="service-card reveal reveal-delay-1 visible">
+        <span class="service-num">02</span>
+        <div class="service-icon">💬</div>
+        <h3 class="service-title">Customer Support</h3>
+        <p class="service-desc">Friendly, professional front-line support that keeps your customers happy and your brand reputation intact.</p>
+        <ul class="service-list">
+          <li>Email &amp; live chat support management</li>
+          <li>Customer inquiry handling &amp; resolution</li>
+          <li>Complaint handling with calm, clear communication</li>
+          <li>Order tracking, updates &amp; issue resolution</li>
+          <li>CRM record updates &amp; ticket management</li>
+          <li>Response templates to reduce reply time</li>
+        </ul>
+      </div>
+
+      <div class="service-card reveal reveal-delay-2 visible">
+        <span class="service-num">03</span>
+        <div class="service-icon">🔍</div>
+        <h3 class="service-title">Research &amp; Digital Support</h3>
+        <p class="service-desc">Clear, usable research and digital assistance that helps you make faster, better-informed decisions.</p>
+        <ul class="service-list">
+          <li>Market &amp; competitor research with written summaries</li>
+          <li>Data collection, collation &amp; structured reporting</li>
+          <li>Internet &amp; product research</li>
+          <li>Content scheduling &amp; social media coordination</li>
+          <li>Administrative reporting &amp; summaries</li>
+          <li>Lead research &amp; database building</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- EXPERIENCE -->
+<section id="experience">
+  <div class="section-inner">
+    <p class="section-label">Work History</p>
+    <h2 class="section-title" style="color:#fff; margin-bottom:0.8rem">Professional <em style="color:var(--gold-light)">Experience</em></h2>
+    <p class="exp-intro">Over a year of focused remote experience delivering real results in admin operations and customer support.</p>
+
+    <div class="exp-timeline">
+      <div class="exp-item reveal visible">
+        <p class="exp-period">Oct 2025 – Mar 2026 · 6 Months</p>
+        <h3 class="exp-role">Virtual Assistant</h3>
+        <p class="exp-company">Remote · Independent Client Support</p>
+        <ul class="exp-achievements">
+          <li>Managed email inboxes handling <span class="exp-highlight">50+ weekly inquiries</span>, keeping backlogs consistently at zero</li>
+          <li>Cut client response time by <span class="exp-highlight">approximately 40%</span> using template systems and inbox triage</li>
+          <li>Organised Google Drive filing systems that improved team workflow and document retrieval</li>
+          <li>Coordinated calendars and meetings across <span class="exp-highlight">multiple time zones</span> with zero scheduling conflicts</li>
+          <li>Handled customer complaints using clear, professional communication that kept clients satisfied</li>
+          <li>Supported content scheduling, admin reporting, and ongoing operational documentation</li>
+        </ul>
+      </div>
+
+      <div class="exp-item reveal reveal-delay-1 visible">
+        <p class="exp-period">Oct 2025 – Mar 2026 · 6 Months</p>
+        <h3 class="exp-role">Customer Support Assistant</h3>
+        <p class="exp-company">Internship · Healspace</p>
+        <ul class="exp-achievements">
+          <li>Responded to customer inquiries achieving a <span class="exp-highlight">95% satisfaction rate</span> across email and chat</li>
+          <li>Managed order tracking and issue resolution so customers always had clear, timely updates</li>
+          <li>Kept CRM records accurate and up to date, supporting clean and reliable customer data</li>
+          <li>Reduced message backlogs by <span class="exp-highlight">building response templates</span> for the most common inquiries</li>
+          <li>Handled escalated complaints with patience and professionalism, retaining customer trust</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TOOLS -->
+<section id="tools">
+  <div class="section-inner">
+    <div class="tools-intro-row">
+      <div class="reveal visible">
+        <p class="section-label">Technology Stack</p>
+        <h2 class="section-title">Tools I Use<br><em>Every Day</em></h2>
+      </div>
+      <div class="reveal reveal-delay-1 visible">
+        <p>I'm comfortable across the tools modern remote teams rely on — from communication and project management to CRM, automation, AI, and design. I adapt quickly to new platforms and learn whatever your workflow needs.</p>
+      </div>
+    </div>
+
+    <div class="tools-categories">
+      <div class="reveal visible">
+        <p class="tool-category-label">Communication &amp; Collaboration</p>
+        <div class="tool-chips">
+          <span class="tool-chip">Gmail</span>
+          <span class="tool-chip">Slack</span>
+          <span class="tool-chip">Zoom</span>
+          <span class="tool-chip">Google Meet</span>
+          <span class="tool-chip">Microsoft Teams</span>
+          <span class="tool-chip">Loom</span>
+        </div>
+      </div>
+      <div class="reveal reveal-delay-1 visible">
+        <p class="tool-category-label">Productivity &amp; Project Management</p>
+        <div class="tool-chips">
+          <span class="tool-chip">Google Workspace</span>
+          <span class="tool-chip">Google Docs</span>
+          <span class="tool-chip">Google Sheets</span>
+          <span class="tool-chip">Google Slides</span>
+          <span class="tool-chip">Google Forms</span>
+          <span class="tool-chip">Google Calendar</span>
+          <span class="tool-chip">Google Drive</span>
+          <span class="tool-chip">Notion</span>
+          <span class="tool-chip">Asana</span>
+          <span class="tool-chip">Trello</span>
+          <span class="tool-chip">ClickUp</span>
+        </div>
+      </div>
+      <div class="reveal reveal-delay-2 visible">
+        <p class="tool-category-label">CRM &amp; Customer Support</p>
+        <div class="tool-chips">
+          <span class="tool-chip">HubSpot CRM</span>
+          <span class="tool-chip">Zoho</span>
+          <span class="tool-chip">Zendesk</span>
+          <span class="tool-chip">Freshdesk</span>
+          <span class="tool-chip">Ticket Management</span>
+        </div>
+      </div>
+      <div class="reveal reveal-delay-3 visible">
+        <p class="tool-category-label">Automation &amp; AI</p>
+        <div class="tool-chips">
+          <span class="tool-chip">Zapier</span>
+          <span class="tool-chip">Make.com</span>
+          <span class="tool-chip">n8n</span>
+          <span class="tool-chip">Claude AI</span>
+          <span class="tool-chip">ChatGPT / OpenAI</span>
+        </div>
+      </div>
+      <div class="reveal reveal-delay-3 visible">
+        <p class="tool-category-label">Design &amp; Content</p>
+        <div class="tool-chips">
+          <span class="tool-chip">Canva</span>
+          <span class="tool-chip">CapCut</span>
+          <span class="tool-chip">HeyGen</span>
+          <span class="tool-chip">ElevenLabs</span>
+          <span class="tool-chip">Buffer</span>
+          <span class="tool-chip">Later</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ACHIEVEMENTS -->
+<section id="achievements">
+  <div class="section-inner">
+    <p class="section-label reveal visible">Key Achievements</p>
+    <h2 class="section-title reveal reveal-delay-1 visible">Results That<br><em>Speak for Themselves</em></h2>
+
+    <div class="achievements-grid">
+      <div class="achievement-card reveal visible">
+        <div class="ach-icon">⚡</div>
+        <div>
+          <p class="ach-title">40% Faster Response Time</p>
+          <p class="ach-desc">Redesigned email triage workflows and built response templates that cut client response time by 40%, clearing backlogs and keeping communication fast and consistent.</p>
+        </div>
+      </div>
+      <div class="achievement-card reveal reveal-delay-1 visible">
+        <div class="ach-icon">⭐</div>
+        <div>
+          <p class="ach-title">95% Customer Satisfaction Rate</p>
+          <p class="ach-desc">Maintained a 95% customer satisfaction rate through calm, clear, and reliable support — handling everything from routine inquiries to escalated complaints.</p>
+        </div>
+      </div>
+      <div class="achievement-card reveal reveal-delay-2 visible">
+        <div class="ach-icon">🗃️</div>
+        <div>
+          <p class="ach-title">Cleaner Digital Filing Systems</p>
+          <p class="ach-desc">Rebuilt client Google Drive structures from the ground up — making files easy to find, folders logical to navigate, and documentation that actually gets used.</p>
+        </div>
+      </div>
+      <div class="achievement-card reveal reveal-delay-3 visible">
+        <div class="ach-icon">📅</div>
+        <div>
+          <p class="ach-title">Zero-Conflict Calendar Management</p>
+          <p class="ach-desc">Managed complex multi-timezone calendars with zero scheduling conflicts, keeping clients, teams, and stakeholders perfectly coordinated.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- STRENGTHS -->
+<section id="strengths">
+  <div class="section-inner">
+    <p class="section-label reveal visible">Professional Strengths</p>
+    <h2 class="section-title reveal reveal-delay-1 visible">Why I <em>Stand Out</em></h2>
+
+    <div class="strengths-grid">
+      <div class="strength-item reveal visible">
+        <div class="strength-icon">✍🏾</div>
+        <p class="strength-name">Strong Written Communication</p>
+        <p class="strength-desc">Clear, professional writing across emails, documentation, and client-facing content. I match your brand voice without needing to be told twice.</p>
+      </div>
+      <div class="strength-item reveal reveal-delay-1 visible">
+        <div class="strength-icon">🔎</div>
+        <p class="strength-name">Attention to Detail</p>
+        <p class="strength-desc">I catch things before they become problems. Every task gets a second look before it goes out the door.</p>
+      </div>
+      <div class="strength-item reveal reveal-delay-2 visible">
+        <div class="strength-icon">⏱️</div>
+        <p class="strength-name">Time Management</p>
+        <p class="strength-desc">Deadlines matter to me. I manage competing tasks without dropping the ball and I communicate early when something needs adjusting.</p>
+      </div>
+      <div class="strength-item reveal visible">
+        <div class="strength-icon">🔐</div>
+        <p class="strength-name">Discretion &amp; Professionalism</p>
+        <p class="strength-desc">I handle sensitive business information with care. What stays confidential, stays confidential.</p>
+      </div>
+      <div class="strength-item reveal reveal-delay-1 visible">
+        <div class="strength-icon">🧭</div>
+        <p class="strength-name">Independent &amp; Self-Directed</p>
+        <p class="strength-desc">I don't need constant direction. I take ownership of my work, figure things out, and flag issues before they escalate.</p>
+      </div>
+      <div class="strength-item reveal reveal-delay-2 visible">
+        <div class="strength-icon">📐</div>
+        <p class="strength-name">Organised &amp; Systematic</p>
+        <p class="strength-desc">I build systems that make future work easier — not just for me, but for everyone on the team.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- EDUCATION -->
+<section id="education">
+  <div class="section-inner">
+    <p class="section-label reveal visible">Education</p>
+    <h2 class="section-title reveal visible" style="color:#fff;">Academic<br><em style="color:var(--gold-light)">Foundation</em></h2>
+
+    <div class="edu-card reveal visible" style="margin-top:3rem">
+      <div class="edu-year">B.Sc.</div>
+      <div>
+        <h3 class="edu-degree">Cooperative Economics and Management</h3>
+        <p class="edu-school">Nnamdi Azikiwe University, Awka · Nigeria</p>
+        <p class="edu-desc">My degree gave me a solid grounding in economics, business administration, and how organisations work — which directly shapes how I approach operations, problem-solving, and client management as a VA.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="section-inner">
+    <p class="section-label">Let's Work Together</p>
+    <h2 class="section-title" style="color:#fff">Ready When<br><em style="color:var(--gold-light)">You Are</em></h2>
+
+    <div class="contact-layout">
+      <div class="reveal visible">
+        <p class="contact-intro">"I'm available for remote VA and Customer Support roles. If you need someone dependable who takes their work seriously — let's talk."</p>
+        <div class="contact-items">
+          <div class="contact-item">
+            <div class="contact-item-icon">📧</div>
+            <div>
+              <p class="contact-item-label">Email</p>
+              <p class="contact-item-value">ezenwosuesther@gmail.com</p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-item-icon">📞</div>
+            <div>
+              <p class="contact-item-label">Phone / WhatsApp</p>
+              <p class="contact-item-value">+234 814 477 9176</p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-item-icon">📍</div>
+            <div>
+              <p class="contact-item-label">Location</p>
+              <p class="contact-item-value">Awka, Nigeria · Available Remotely Worldwide</p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-item-icon">🕐</div>
+            <div>
+              <p class="contact-item-label">Timezone</p>
+              <p class="contact-item-value">WAT (UTC+1) · Flexible to client needs</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="contact-cta-box reveal reveal-delay-1 visible">
+        <div class="avail-badge">
+          <span class="avail-dot"></span>
+          Currently Available for Hire
+        </div>
+        <h3 class="contact-cta-title">Let's Build Something Together</h3>
+        <p class="contact-cta-body">Whether you need a VA, a customer support specialist, or someone to keep your admin running smoothly — I'm ready. I show up, I follow through, and I genuinely care about the work I do for my clients.</p>
+        <a href="mailto:ezenwosuesther@gmail.com" class="btn-primary">Send Me a Message</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <p class="footer-copy">© 2026 Chisom Esther Ezenwosu. All rights reserved.</p>
+  <p class="footer-brand">Chisom Esther Ezenwosu</p>
+  <p class="footer-copy">Virtual Assistant · Customer Support · Nigeria (Remote)</p>
+</footer>
+
+<script>
+  const reveals = document.querySelectorAll('.reveal');
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) entry.target.classList.add('visible');
+    });
+  }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+  reveals.forEach(el => observer.observe(el));
+</script>
+
+
+</body></html>
